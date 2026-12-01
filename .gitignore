@@ -225,3 +225,8 @@ __marimo__/
 app.db
 uploads
 */*-example.py
+
+app.db
+app.db-shm
+app.db-wal
+uploads/
